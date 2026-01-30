@@ -1,0 +1,12 @@
+{
+  "enabled": true,
+  "tripped": false,
+  "trip_reason": "",
+  "trip_time": "",
+  "daily_stats": {
+    "date": "2026-01-30",
+    "pnl": 0.0,
+    "trades": 0,
+    "consecutive_losses": 0
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "current_volume": 15423.83,
+  "target_volume": 1000000,
+  "start_date": "2026-01-30T15:00:06.148054",
+  "end_date": "2026-03-31T15:00:06.148054",
+  "daily_targets": {},
+  "trade_history": [
+    {
+      "time": "2026-01-30T15:03:07.135151",
+      "lot_size": 0.01,
+      "price": 5134.09,
+      "notional": 5134.09,
+      "cumulative": 5134.09
+    },
+    {
+      "time": "2026-01-30T15:04:42.502922",
+      "lot_size": 0.01,
+      "price": 5144.34,
+      "notional": 5144.34,
+      "cumulative": 10278.43
+    },
+    {
+      "time": "2026-01-30T15:35:15.786913",
+      "lot_size": 0.01,
+      "price": 5145.4,
+      "notional": 5145.4,
+      "cumulative": 15423.83
+    }
+  ]
+}
